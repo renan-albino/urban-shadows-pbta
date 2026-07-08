@@ -2,11 +2,11 @@
   "id": "urban-shadows-pbta",
   "title": "Urban Shadows 2E (PbtA)",
   "description": "Unofficial Urban Shadows 2E RPG custom sheet module, to be used with the Powered by the Apocalypse (PbtA) system.",
-  "version": "#{VERSION}#",
+  "version": "2.2.0",
   "compatibility": {
-    "minimum": 13,
-    "verified": 13.351,
-    "maximum": 13
+    "minimum": 14.364,
+    "verified": 14.364,
+    "maximum": 14
   },
   "authors": [
     {
@@ -57,65 +57,14 @@
     }
   ],
   "packs": [
-    {
-      "name": "play-materials",
-      "label": "Play Materials",
-      "path": "packs/play-materials",
-      "type": "Item",
-      "system": "pbta",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "playbooks",
-      "label": "Playbooks",
-      "path": "packs/playbooks",
-      "type": "Item",
-      "system": "pbta",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "gear",
-      "label": "Gear",
-      "path": "packs/gear",
-      "type": "Item",
-      "system": "pbta",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "city-hubs",
-      "label": "City Hubs",
-      "path": "packs/city-hubs",
-      "type": "Actor",
-      "system": "pbta",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "roll-tables",
-      "label": "Roll Tables",
-      "path": "packs/roll-tables",
-      "type": "RollTable",
-      "system": "pbta",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    }
+    { "name": "play-materials", "label": "Play Materials", "path": "packs/play-materials", "type": "Item", "system": "pbta" },
+    { "name": "playbooks", "label": "Playbooks", "path": "packs/playbooks", "type": "Item", "system": "pbta" },
+    { "name": "gear", "label": "Gear", "path": "packs/gear", "type": "Item", "system": "pbta" },
+    { "name": "roll-tables", "label": "Roll Tables", "path": "packs/roll-tables", "type": "RollTable", "system": "pbta" }
   ],
-  "url": "#{URL}#",
-  "manifest": "#{MANIFEST}#",
-  "download": "#{DOWNLOAD}#",
+  "url": "https://github.com/philote/urban-shadows-pbta",
+  "manifest": "https://raw.githubusercontent.com/renan-albino/urban-shadows-pbta/main/module.json",
+  "download": "https://github.com/renan-albino/urban-shadows-pbta/archive/refs/heads/main.zip",
   "license": "LICENSE",
   "readme": "README.md",
   "bugs": "https://github.com/philote/urban-shadows-pbta/issues",
